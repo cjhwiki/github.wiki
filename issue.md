@@ -1,5 +1,6 @@
+将一个任务或问题分配给一个issue进行追踪和管理  
 任务管理  
-bug报告  
+bug报告（bug管理系统或TiDD的ticket）  
 ### @功能
 @mour  
 @zuzhi可以让组织中所有成员收到通知
