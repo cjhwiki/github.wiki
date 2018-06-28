@@ -5,7 +5,7 @@
 托管仓库数|https://github.com/features/hosting
 套餐类型|https://github.com/plans
 当前备受瞩目的项目|https://github.com/trending
-正在GitHub上开发的知名软件、开源框架、项目
+-|正在GitHub上开发的知名软件、开源框架、项目
 Ruby中使用的一种代表性web框架|https://github.com/rails/rails
 js界大受欢迎的平台|https://github.com/joyent/node
 所有领域都在应用的[[js库]]|https://github.com/jquery/jquery
