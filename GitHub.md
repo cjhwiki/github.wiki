@@ -5,5 +5,4 @@
 总部|旧金山  
 创始人|Chris Wanstrath  
 初衷|轻松分享代码  
-辅助多人协同开发|替代产品：群件groupware、CRM（顾客关系管理）
-
+辅助多人协同开发/编程|替代产品：群件groupware、CRM（顾客关系管理）
