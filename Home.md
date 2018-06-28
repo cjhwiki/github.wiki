@@ -1,6 +1,7 @@
 [[!标准]] [[webs]]  
 [[GitHub]]  [[GitHub与Git]]  
-[[Pull requests]]  [[issue]] [[wiki]]
+[[Pull requests]]  [[issue]] [[wiki]]  
+[[watch]]
 
 开发者在本地对源代码进行更改后，向GitHub中托管的仓库请求合并的功能
 开源软件的源代码  
