@@ -11,3 +11,6 @@ js界大受欢迎的平台|https://github.com/joyent/node
 所有领域都在应用的[[js库]]|https://github.com/jquery/jquery
 php编写的全栈式web框架|https://github.com/symfony/symfony
 Twitter界面组件集|https://github.com/twitter/bootstrap
+轻松 Rails|http://www.slideshare.net/a_matsuda/rails-development-that-doesnt-hurt
+面向对象社会化编程脚本语言Ruby|http://speakerdeck.com/a_matsuda/object-oriented-social-coding-scripting-language-ruby
+社会化编程的世界|https://speakerdeck.com/u/a_matsuda/p/social-coding
